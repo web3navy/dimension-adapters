@@ -2,7 +2,7 @@ import { FetchOptions, SimpleAdapter } from "../../adapters/types";
 import { CHAIN } from "../../helpers/chains";
 import fetchURL from "../../utils/fetchURL";
 
-const historicalVolumeEndpoint = "https://new-swapopen.bitapi.vip/st/getOrderDayList"
+const historicalVolumeEndpoint = "https://new-swapopen.bitapi.vip/swapx/getOrderDayVolume"
 
 interface IVolumeall {
     volume: string;
